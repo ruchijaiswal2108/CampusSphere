@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CampusSphere</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <h1>CampusSphere</h1>
+    </nav>
+
+    <section class="container">
+      <h2>Internship Registration Form</h2>
+
+      <form action="/submit" method="POST">
+        <input type="text" name="name" placeholder="Enter your name" required />
+
+        <input
+          type="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <input
+          type="text"
+          name="role"
+          placeholder="Preferred Internship Role"
+          required
+        />
+
+        <input type="text" name="college" placeholder="College Name" required />
+
+        <input type="text" name="year" placeholder="Year of Study" required />
+
+        <input
+          type="text"
+          name="skills"
+          placeholder="Skills (HTML, CSS, JavaScript)"
+          required
+        />
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </body>
+</html>
